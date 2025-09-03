@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hbd pochu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Single+Day&display=swap');
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-image: url('https://cdn.wallpapersafari.com/49/97/u2IblU.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        background-attachment: fixed;
+    }
+
+    .frame {
+        width: 348px;
+        height: 406px;
+        background-color: #85A7D4;
+
+    }
+
+    .box {
+        width: 325px;
+        height: 351px;
+        background-image: url('clouds.jpg');
+        background-position: center;
+        background-size: cover;
+        top: 40px;
+        left: 12px;
+        position: relative;
+    }
+
+    .for-goldie {
+        position: absolute;
+        top: -30px;
+        left: 10px;
+        width: 138px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .for-goldie p {
+        font-family: 'Press Start 2P', cursive;
+        font-size: 13px;
+        letter-spacing: 0%;
+        line-height: 100%;
+        color: white;
+    }
+
+    .mail {
+        position: absolute;
+        top: -45px;
+        left: 270px;
+    }
+
+    .mail img {
+        width: 47px;
+        height: 44px;
+    }
+
+    .cd {
+        position: absolute;
+        top: -34px;
+        left: 285px;
+    }
+
+    .cd img {
+        width: 27px;
+        height: 27px;
+    }
+
+
+    .bunny {
+        position: absolute;
+        top: 80px;
+        left: 140px;
+    }
+
+    .bunny img {
+        width: 192px;
+        height: 192px;
+    }
+
+    .speech {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+    }
+
+    .speech img {
+        width: 191px;
+        height: 172px;
+    }
+
+    .words {
+        position: absolute;
+        top: 70px;
+        left: 30px;
+        width: 148px;
+        height: 37px;
+        display: flex;
+    }
+
+    .words p {
+        font-family: 'Press Start 2P', cursive;
+        font-size: 12px;
+        letter-spacing: 1.0;
+        line-height: 100%;
+        color: #308BDA;
+        text-align: center;
+    }
+
+    .newWords {
+        position: absolute;
+        top: 220px;
+        left: 88px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .newWords img {
+        width: 143px;
+        height: 150px;
+    }
+
+    .newWords-text {
+        position: absolute;
+        top: 285px;
+        left: 149px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .newWords-text img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .ribbon {
+        position: absolute;
+        top: -36px;
+        left: 270px;
+    }
+
+    .ribbon img {
+        width: 46px;
+        height: 35px;
+    }
+
+    .frame2 {
+        width: 284px;
+        height: 259px;
+        position: absolute;
+        top: 40px;
+        left: 20px;
+        background-image: url("kulangsalambingitalksksksks.jpg");
+        background-position: center;
+        background-size: cover;
+    }
+
+    .message {
+        position: absolute;
+        top: 50px;
+        left: 55px;
+    }
+
+    .message p {
+        font-size: 16px;
+        font-family: 'Single Day', cursive;
+        color: white;
+        animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .heart-button {
+        position: absolute;
+        top: 210px;
+        left: 95px;
+    }
+
+    .heart-button button {
+        width: 98px;
+        height: 39px;
+        background-color: #80B0CD;
+        border-radius: 20px;
+        border-color: white;
+        color: white;
+        font-family: 'Press Start 2P', cursive;
+        font-size: 7px;
+    }
+
+    @media (max-width: 480px) {
+        .frame {
+            transform: scale(0.8);
+        }
+    }
+</style>
+
+<body>
+    <div class="frame">
+        <div class="box">
+            <div class="for-goldie">
+                <p>for goldie</p>
+            </div>
+            <div class="mail">
+                <img onclick="showMessage()" src="mail-removebg-preview.png">
+            </div>
+            <div class="ribbon">
+                <img onclick="showMessage()" src="ribbon.png">
+            </div>
+
+
+            <div class="bunny">
+                <img src="Bunny_-removebg-preview.png">
+            </div>
+            <div class="speech">
+                <img src="Round_Thought_Bubble_Thinking_Blue_Speech-removebg-preview.png">
+            </div>
+            <div class="words">
+                <p id="words-text">you are amazing.</p>
+            </div>
+            <div class="newWords">
+                <img onclick="generate()"
+                    src="Decoração_De_Fronteira_De_Nuvem_Azul_PNG___Nuvens_Azuis__Borda_Preta__Linha_Traço_Imagem_PNG_e_PSD_Para_Download_Gratuito-removebg-preview.png">
+            </div>
+            <div class="newWords-text">
+                <img onclick="generate()" src="shuffle.png">
+            </div>
+            <div class="frame2" id="frame2" style="display:none;">
+                <div class="message">
+                    <p>happy bday my pochu! i hope <br> u love this simple web app i <br> made. i cant believe you are
+                        <br> 22. i just want to let you <br> know that you are the most <br> understanding person i
+                        know.<br> i love you ^^
+                    </p>
+                </div>
+                <div class="heart-button"> <button onclick="doneReading()" type="button">done reading!</button> </div>
+            </div>
+
+
+        </div>
+
+
+</body>
+
+</html>
+
+<script>
+    const compliments = [
+        "you are amazing.",
+        "you have a beautiful smile.",
+        "you light up the room.",
+        "you are so kind.",
+        "you are intelligent.",
+        "you are brave.",
+        "you inspire others.",
+        "you are thoughtful.",
+        "you are unique.",
+        "you are talented.",
+        "you have a kind heart.",
+        "you are creative.",
+        "you are lovable.",
+        "you are resilient.",
+        "you are a good friend.",
+        "you are caring.",
+        "you are strong.",
+        "you are generous.",
+        "you are supportive.",
+        "you are hardworking.",
+        "you are dependable.",
+        "you are uplifting.",
+        "you are beautiful inside and out.",
+        "you are admirable.",
+        "you are inspiring.",
+        "you are confident.",
+        "you are capable.",
+        "you are trustworthy.",
+        "you are encouraging.",
+        "you are radiant.",
+        "you are worthy of love.",
+        "you are thoughtful of others.",
+        "you are patient.",
+        "you are understanding.",
+        "you are important.",
+        "you are valuable.",
+        "you are a joy to be around.",
+        "you are cheerful.",
+        "you are optimistic.",
+        "you are charming.",
+        "you are fun to be with.",
+        "you are helpful.",
+        "you are reliable.",
+        "you are wise.",
+        "you are talented in many ways.",
+        "you are determined.",
+        "you are forgiving.",
+        "you are passionate.",
+        "you are compassionate.",
+        "you are lovable just as you are.",
+        "you are a great listener.",
+        "you are inspiring to others.",
+        "you are considerate.",
+        "you are resourceful.",
+        "you are ambitious.",
+        "you are thoughtful with your words.",
+        "you are kindhearted.",
+        "you are courageous.",
+        "you are respectful.",
+        "you are genuine.",
+        "you are down-to-earth.",
+        "you are radiant with positivity.",
+        "you are warm.",
+        "you are sweet.",
+        "you are uplifting to others.",
+        "you are precious.",
+        "you are delightful.",
+        "you are extraordinary.",
+        "you are motivating.",
+        "you are lovely.",
+        "you are unforgettable.",
+        "you are remarkable.",
+        "you are charmingly unique.",
+        "you are caring and selfless.",
+        "you are one of a kind.",
+        "you are comforting.",
+        "you are brave even in hard times.",
+        "you are thoughtful and kind.",
+        "you are incredible.",
+        "you are amazing just the way you are.",
+        "you are glowing.",
+        "you are full of potential.",
+        "you are inspiring to be around.",
+        "you are wonderful.",
+        "you are kind to everyone.",
+        "you are supportive of your friends.",
+        "you are admirable in so many ways.",
+        "you are lovable no matter what.",
+        "you are stronger than you think.",
+        "you are deserving of happiness.",
+        "you are enough.",
+        "you are full of light.",
+        "you are special.",
+        "you are uplifting even without trying.",
+        "you are brave for facing challenges.",
+        "you are someone’s favorite person.",
+        "you are loved deeply.",
+        "you are perfect just being you.",
+        "you are valued.",
+        "you are a blessing.",
+        "you are appreciated."
+    ];
+
+    function generate() {
+        const random = Math.floor(Math.random() * compliments.length);
+        const element = document.getElementById("words-text");
+        element.innerText = compliments[random];
+    }
+
+    function showMessage() {
+        document.getElementById("frame2").style.display = "block";
+    }
+
+    function doneReading() {
+        document.getElementById("frame2").style.display = "none";
+    }
+
+    function openPlayer() {
+        document.getElementById("frame3").style.display = "block";
+    }
+
+    function exitPlayer() {
+        document.getElementById("frame3").style.display = "none";
+    }
+
+
+</script>
